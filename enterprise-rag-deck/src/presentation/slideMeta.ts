@@ -1,0 +1,28 @@
+export const SLIDE_TITLES = [
+  'Title',
+  'Executive summary',
+  'What is RAG?',
+  'End-to-end journey',
+  'ServiceNow ingestion',
+  'Processing pipeline',
+  'Chunking strategy',
+  'Embeddings',
+  'Vector database',
+  'Query retrieval flow',
+  'Hybrid search',
+  'Reranking',
+  'Prompt engineering',
+  'Security & compliance',
+  'Preventing data leakage',
+  'Cost estimation',
+  'Performance & scale',
+  'Observability',
+  'Future roadmap',
+  'ROI & impact',
+  'Final architecture',
+  'Beyond Now Assist',
+  'User query → answer journey',
+  'Thank you',
+] as const
+
+export const SLIDE_COUNT = SLIDE_TITLES.length
